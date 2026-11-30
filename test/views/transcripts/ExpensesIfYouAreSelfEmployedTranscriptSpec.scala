@@ -44,6 +44,13 @@ class ExpensesIfYouAreSelfEmployedTranscriptSpec extends ViewBehaviours {
         "https://www.gov.uk/",
         expectedOpensInNewTab = true
       )
+      assertLinkById(
+        doc,
+        "youtube-link",
+        "YouTube.",
+        "https://www.youtube.com/user/hmrcgovuk",
+        expectedOpensInNewTab = true
+      )
     }
 
     "have correct content" in {
@@ -51,41 +58,34 @@ class ExpensesIfYouAreSelfEmployedTranscriptSpec extends ViewBehaviours {
 
       val h1s = doc.getElementsByTag("h1")
       h1s.size() mustBe 1
-      h1s.first().text() mustBe "Video transcript – What self-employed expenses can I include in my tax return?"
+      h1s.first().text() mustBe "Video transcript – What self-employed expenses can I include in my 2025 to 2026 tax return?"
 
       val elements = doc.getElementsByTag("article").first().getElementsByTag("p").asScala.toList.map(_.text())
       val bullets = doc.getElementsByTag("article").first().getElementsByTag("li").asScala.toList.map(_.text())
 
       val bulletList = List(
-        "office property and equipment",
-        "travel, including cars and vans",
-        "staff",
-        "any legal and financial costs",
-        "and marketing and subscriptions.",
         "your home and accommodation",
         "food",
         "clothing",
         "holidays",
-        "and anything you buy for you and your family."
+        "anything you buy for you and your family"
       )
 
       val contentList = List(
-        "You’re self-employed – which means you have essential costs to keep your business running. You can deduct these " +
+        "You’re self-employed, which means you have essential costs to keep your business running. You can deduct these " +
           "costs – called allowable expenses – to work out your taxable profit.",
-        "But remember – if you’re using the one thousand pound tax-free trading allowance, you can’t claim any expenses.",
-        "Allowable expenses include:",
+        "But remember, if you’re using the one thousand pound tax-free trading allowance, you can’t claim any expenses.",
         "You can’t claim for anything you spend on personal things, such as:",
         "You may want to use simplified expenses – this means you claim a flat rate instead of working out the actual " +
           "costs. For example, for car travel you can claim 45 pence a mile up to 10,000 miles and then 25 pence a mile over this amount.",
         "If your income is at or above the VAT threshold, you’ll need to list each expense individually under the " +
           "appropriate heading. This also applies if you didn’t trade a full year but would have earned this amount or " +
-          "more if you had – for example, your income for six months was fifty thousand pounds – so in 12 months it " +
+          "more if you had. For example, your income for six months was fifty thousand pounds, so in 12 months it " +
           "would have been a hundred thousand pounds.",
         "If your income is below the VAT threshold, it’s up to you whether you give us your total amount " +
           "of expenses or list them individually.",
         "It’s important you keep records and proof of your business costs – you’ll need them to complete your Self Assessment tax return."+
-          " Sometimes we ask to see these, but please don’t send them with your return.",
-        "You can find more information about Self Assessment on GOV.UK " +
+          " Sometimes we ask to see these, but please don’t send them with your return. You can find more information about Self Assessment on GOV.UK " +
         "and in our other helpful videos on YouTube."
       )
 

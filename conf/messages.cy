@@ -1206,28 +1206,24 @@ yourIncomeFromPropertyTaxReturnTranscript.paragraph17 = Gallwch ddod o hyd i rag
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 #~~ Expenses if you are self employed transcript
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.title = Trawsgrifiad fideo - Pa dreuliau hunangyflogedig alla i eu cynnwys yn fy Ffurflen Dreth?
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.heading = Trawsgrifiad fideo - Pa dreuliau hunangyflogedig alla i eu cynnwys yn fy Ffurflen Dreth?
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph1 = Rydych yn hunangyflogedig sy’n golygu bod gennych gostau hanfodol er mwyn cadw’ch busnes i redeg. Gallwch ddidynnu’r costau hyn, a elwir yn dreuliau caniataol, er mwyn cyfrifo’ch elw trethadwy.
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph2 = Ond cofiwch – os ydych yn defnyddio’r lwfans masnachu rhydd o dreth gwerth mil o bunnoedd, ni allwch hawlio unrhyw dreuliau.
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph3 = Mae treuliau caniataol yn cynnwys:
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet1 = eiddo ac offer ar gyfer y swyddfa
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet2 = teithio, gan gynnwys ceir a faniau
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet3 = staff
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet4 = unrhyw gostau cyfreithiol ac ariannol
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet5 = a hefyd marchnata a thanysgrifiadau.
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph4 = Ni allwch hawlio ar gyfer unrhyw beth rydych yn ei wario ar bethau personol megis:
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para4bullet1 = eich cartref a’ch llety
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para4bullet2 = bwyd
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para4bullet3 = dillad
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para4bullet4 = gwyliau
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para4bullet5 = ac unrhyw beth rydych yn ei brynu ar eich cyfer chi a’ch teulu
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph5 = Efallai y byddwch eisiau defnyddio treuliau symlach – mae hyn yn golygu eich bod yn hawlio ar gyfradd unffurf yn lle cyfrifo’r costau gwirioneddol. Er enghraifft, ar gyfer teithio gyda char, gallwch hawlio 45 ceiniog y filltir am hyd at 10,000 o filltiroedd ac wedyn 25 ceiniog y filltir dros y swm hwn.
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph6 = Os yw’ch incwm ar neu uwchlaw’r trothwy TAW, bydd angen i chi restru pob traul ar wahân o dan y pennawd priodol.
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph7 = Os yw’ch incwm islaw’r trothwy TAW, chi sydd i benderfynu a ydych chi’n rhoi cyfanswm eich treuliau i ni neu’n eu rhestru’n unigol.
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph8 = Mae’n bwysig eich bod yn cadw cofnodion a thystiolaeth o’r costau busnes – bydd angen y rhain arnoch er mwyn llenwi’ch Ffurflen Dreth Hunanasesiad. Weithiau byddwn yn gofyn am gael gweld y rhain, ond peidiwch â’u hanfon gyda’ch Ffurflen Dreth.
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph9.prefix = Gallwch ddod o hyd i ragor o wybodaeth am Hunanasesiad ar
-sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph9.suffix = ac yn ein fideos defnyddiol eraill ar YouTube.
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.title            = Trawsgrifiad fideo - Pa dreuliau hunangyflogaeth y gallaf eu cynnwys yn fy Ffurflen Dreth 2025 i 2026?
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.heading          = Trawsgrifiad fideo - Pa dreuliau hunangyflogaeth y gallaf eu cynnwys yn fy Ffurflen Dreth 2025 i 2026?
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph1       = Rydych yn hunangyflogedig, sy’n golygu bod gennych gostau hanfodol er mwyn cadw’ch busnes i redeg. Gallwch ddidynnu’r costau hyn – a elwir yn dreuliau caniataol – er mwyn cyfrifo’ch elw trethadwy.
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph2       = Ond cofiwch – os ydych yn defnyddio’r lwfans masnachu rhydd o dreth gwerth mil o bunnoedd, ni allwch hawlio unrhyw dreuliau.
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph3       = Ni allwch hawlio ar gyfer unrhyw beth rydych yn ei wario ar bethau personol megis:
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet1     = eich cartref a’ch llety
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet2     = bwyd
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet3     = dillad
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet4     = gwyliau
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.para3bullet5     = unrhyw beth rydych yn ei brynu ar eich cyfer chi a’ch teulu
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph4       = Efallai y byddwch eisiau defnyddio treuliau symlach – mae hyn yn golygu eich bod yn hawlio ar gyfradd unffurf yn lle cyfrifo’r costau gwirioneddol. Er enghraifft, ar gyfer teithio mewn car, gallwch hawlio 45 ceiniog y filltir am hyd at 10,000 o filltiroedd, ac wedyn 25 ceiniog y filltir dros y swm hwn.
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph5       = Os yw’ch incwm yn hafal i, neu dros, y trothwy ar gyfer TAW, bydd angen i chi restru pob traul yn unigol o dan y pennawd priodol. Mae hyn hefyd yn berthnasol os nad oeddech yn masnachu am flwyddyn gyflawn, ond y byddech wedi ennill y swm hwn neu fwy pe baech wedi gwneud hynny. Er enghraifft, eich incwm am chwe mis oedd hanner can mil o bunnoedd, felly dros 12 mis byddai wedi bod yn gan mil o bunnoedd.
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph6       = Os yw’ch incwm yn llai na’r trothwy ar gyfer TAW, eich penderfyniad chi yw p’un a ydych am roi gwybod i ni am gyfanswm eich treuliau neu eu rhestru’n unigol.
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph7.p1    = Mae’n bwysig eich bod yn cadw cofnodion a thystiolaeth o’r costau busnes – bydd angen y rhain arnoch chi er mwyn llenwi’ch Ffurflen Dreth Hunanasesiad. Weithiau, byddwn yn gofyn am gael gweld y rhain, ond peidiwch â’u hanfon gyda’ch Ffurflen Dreth. Gallwch ddod o hyd i ragor o wybodaeth am Hunanasesiad ar
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph7.link1 = GOV.UK
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph7.p2    = ac yn ein fideos eraill ar
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph7.p3    = YouTube.
+sa.expenses.what_expenses_can_i_include_in_my_sa_tax_return_transcript.paragraph7.link2 = https://www.youtube.com/user/hmrcgovuk
 
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 #~~ Claiming motoring expenses if you’re self-employed transcript
