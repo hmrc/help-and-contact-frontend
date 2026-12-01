@@ -6,7 +6,7 @@ private object AppDependencies {
   import play.core.PlayVersion
   import play.sbt.PlayImport.*
 
-  val playfrontendHmrcVersion = "13.17.0"
+  val playfrontendHmrcVersion = "13.18.0"
 
   val compile: Seq[ModuleID] = Seq(
     ws,
