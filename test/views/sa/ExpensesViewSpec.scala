@@ -112,7 +112,7 @@ class ExpensesViewSpec extends ViewBehaviours {
       assertLinkById(
         doc,
         "what-expenses-can-i-include-video",
-        "Video – What self-employed expenses can I include in my tax return? (opens in new tab)",
+        "Video – What self-employed expenses can I include in my 2025 to 2026 tax return? (opens in new tab)",
         "https://www.youtube.com/watch?v=EQnlgdz9UwI",
         expectedOpensInNewTab = true
       )
