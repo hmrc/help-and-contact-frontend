@@ -89,7 +89,7 @@ class HelpWithYourSelfAssessmentTaxReturnViewSpec extends ViewBehaviours {
         doc,
         "why-i-have-been-sent-tax-video",
         "Video - What to do if you’ve been sent a tax return? (opens in a new tab)",
-        "https://www.youtube.com/watch?v=Eaf09H_HTH0",
+        "https://www.youtube.com/watch?v=5BRNpQIGqgI",
         expectedOpensInNewTab = true
       )
       assertLinkById(
