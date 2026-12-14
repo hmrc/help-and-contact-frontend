@@ -56,5 +56,6 @@ class PageTypeResolverService @Inject()(
     case p@PageType.ClosingLimitedCompanyCT => ctax_closing_limited_company(p.name, appConfig)(messages)
     case p@PageType.GetUtrCT => ctax_ask_utr_corporation_tax(p.name, appConfig)(messages)
     case p@PageType.ContactHMRC => contact_hmrc(p.name, appConfig)(messages)
+    case p @ PageType.ComplaintsToHMRC => complaints_to_hmrc(p.name, appConfig)(messages)
   }
 }
