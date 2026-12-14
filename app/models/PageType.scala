@@ -121,7 +121,7 @@ object PageType {
     val name = "complaints-to-hmrc"
     val messageKey = ""
     val category = HelpCategory.GEN
-    val route = "corporation-tax/complaints-to-hmrc"
+    val route = "corporation-tax/complaints-to-hmrc/make-a-complaint"
   }
 
   case object PayeStopEmployer extends PageType {
