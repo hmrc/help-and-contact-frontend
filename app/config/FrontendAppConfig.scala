@@ -32,7 +32,7 @@ import utils.PortalUrlBuilder
 
 
 @Singleton
-class FrontendAppConfig @Inject()(servicesConfig: ServicesConfig,
+class FrontendAppConfig @Inject()(val servicesConfig: ServicesConfig,
                                   configuration: Configuration,
                                   override val languageUtils: LanguageUtils)
     extends PortalUrlBuilder {

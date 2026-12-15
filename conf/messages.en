@@ -62,6 +62,8 @@ help_and_contact.how_to_pay = How to pay
 help_and_contact.closing_a_limited_company = Closing a limited company
 help_and_contact.get_a_copy_of_your_unique_taxpayer_reference_utr = Get a copy of your Unique Taxpayer Reference (UTR)
 help_and_contact.contact_hmrc = Contact HMRC
+help_and_contact.complaints_to_hmrc = Complaints to HMRC
+help_and_contact.complaints_to_hmrc.nav = Make a complaint
 
 help_and_contact.help_with_your_bta_account = Help with your business tax account (BTA)
 help_and_contact.paragraph1 = Your business tax account lets you manage your HMRC business taxes, duties, and schemes online.

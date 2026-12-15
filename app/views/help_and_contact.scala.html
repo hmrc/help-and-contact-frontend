@@ -33,7 +33,7 @@ fullWidth = true,
 serviceInfoContent = serviceInfoContent) {
 
 <div class="govuk-grid-column-one-quarter">
- @for(category <- HelpCategory.values) {
+ @for(category <- HelpCategory.values(appConfig)) {
   @defining(pageTypes.filter(_.category == category)) { filteredLinks =>
    @if(filteredLinks.nonEmpty) {
    <h2 class="govuk-heading-m">

@@ -62,6 +62,8 @@ help_and_contact.how_to_pay = Sut i dalu
 help_and_contact.closing_a_limited_company = Cau cwmni cyfyngedig
 help_and_contact.get_a_copy_of_your_unique_taxpayer_reference_utr = Cael copi o’ch Cyfeirnod Unigryw y Trethdalwr (UTR)
 help_and_contact.contact_hmrc = Cysylltu â CThEF
+help_and_contact.complaints_to_hmrc = Cwynion i CThEF
+help_and_contact.complaints_to_hmrc.nav = Gwneud cwyn
 
 help_and_contact.help_with_your_bta_account = Help gyda’ch cyfrif treth busnes (BTA)
 help_and_contact.paragraph1 = Mae’ch cyfrif treth busnes yn gadael i chi reoli’ch trethi, tollau a chynlluniau busnes CThEF ar-lein.
