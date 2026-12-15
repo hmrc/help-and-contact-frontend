@@ -117,6 +117,13 @@ object PageType {
     val route = "corporation-tax/contact-hmrc"
   }
 
+  case object ComplaintsToHMRC extends PageType {
+    val name = "complaints-to-hmrc"
+    val messageKey = ""
+    val category = HelpCategory.GEN
+    val route = "corporation-tax/complaints-to-hmrc/make-a-complaint"
+  }
+
   case object PayeStopEmployer extends PageType {
     val name = "stop-being-an-employer"
     val messageKey = "help_and_contact.paye_stop_being_an_employer"
@@ -217,7 +224,10 @@ object PageType {
     GetUtrCT,
 
     // Contact HMRC
-    ContactHMRC
+    ContactHMRC,
+
+    //Complaints to HMRC
+    ComplaintsToHMRC
   )
 
   def withName(name: String): Option[PageType] = values.find(_.name == name)
