@@ -1856,3 +1856,15 @@ paye.cis.refunds.section3.p3 = Peidiwch â chysylltu â ni dros y ffôn oni bai 
 paye.cis.refunds.section3.linkText = Sut i wneud cais am ad-daliad CIS (yn agor tab newydd)
 
 ########## 2025 PAYE changes END ##########
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#~~ Complaints to HMRC
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+complaints.hmrc.heading = Cwynion i CThEF
+complaints.hmrc.description = Gallwch wneud cwyn os ydych wedi rhoi gwybod i CThEF am y broblem yn barod ac na chafodd y broblem ei datrys. Gallwch hefyd wneud cwyn os oes angen i chi drafod y ffordd y gwnaeth CThEF ddelio â’r broblem.
+complaints.hmrc.service.heading = Gallwch ddefnyddio’r gwasanaeth hwn i wneud y canlynol:
+complaints.hmrc.service.item1 = gwneud cwyn newydd
+complaints.hmrc.service.item2 = rhoi gwybodaeth ychwanegol i ni ynghylch cwyn sy’n bodoli eisoes
+complaints.hmrc.service.item3 = gofyn i ni adolygu canlyniad eich cwyn
+complaints.hmrc.appeal = Mae cwyn yn wahanol i apêl. Gallwch wneud apêl os ydych yn anghytuno â phenderfyniad gan CThEF, fel penderfyniad ynghylch treth neu gosb.
+complaints.hmrc.link = Gwneud cwyn, ei diweddaru neu ei hadolygu (yn agor tab newydd)

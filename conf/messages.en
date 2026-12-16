@@ -1840,3 +1840,15 @@ paye.cis.refunds.section3.p3 = Do not call unless it has been more than 40 worki
 paye.cis.refunds.section3.linkText = How to claim a CIS refund (opens in new tab)
 
 ########## 2025 PAYE changes END ##########
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#~~ Complaints to HMRC
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+complaints.hmrc.heading = Complaints to HMRC
+complaints.hmrc.description = You can make a complaint if you have told HMRC about the problem before and it was not solved, or if you need to discuss how the problem was handled by HMRC.
+complaints.hmrc.service.heading = You can use this service to:
+complaints.hmrc.service.item1 = make a new complaint
+complaints.hmrc.service.item2 = give us more information about an existing complaint
+complaints.hmrc.service.item3 = ask us to review the outcome of your complaint
+complaints.hmrc.appeal = A complaint is different to an appeal. You can make an appeal if you disagree with a decision from HMRC, like about tax or a penalty.
+complaints.hmrc.link = Make, update or review a complaint (opens in new tab)
