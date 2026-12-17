@@ -1,5 +1,5 @@
 /*
- * Copyright 2024 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -213,6 +213,14 @@ class PageTypeResolverServiceSpec extends ControllerSpecBase with MockitoSugar w
       val pageType = PageType.ContactHMRC
       val result = service.resolve(pageType)(fakeServiceInfoRequest(), message)
       val expectedContent: HtmlFormat.Appendable = views.html.general.contact_hmrc(pageType.name, frontendAppConfig)(messages)
+      result.body mustBe expectedContent.body
+    }
+
+    "return the correct HTML for ComplaintsToHMRC PageType" in {
+      val service = new PageTypeResolverService(frontendAppConfig)
+      val pageType = PageType.ComplaintsToHMRC
+      val result = service.resolve(pageType)(fakeServiceInfoRequest(), message)
+      val expectedContent: HtmlFormat.Appendable = views.html.general.complaints_to_hmrc(pageType.name, frontendAppConfig)(messages)
       result.body mustBe expectedContent.body
     }
   }
