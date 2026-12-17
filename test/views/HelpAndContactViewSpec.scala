@@ -1,5 +1,5 @@
 /*
- * Copyright 2024 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -73,7 +73,8 @@ class HelpAndContactViewSpec extends ViewBehaviours with GuiceOneAppPerSuite {
         ("nav-link-how-to-pay", "How to pay and deadlines", "/business-account/help/corporation-tax/how-to-pay"),
         ("nav-link-closing-limited-company", "Closing a limited company", "/business-account/help/closing-limited-company"),
         ("nav-link-ask-your-corporation-tax-utr", "Get a copy of your Unique Taxpayer Reference (UTR)", "/business-account/help/ask-for-copy-of-your-corporation-tax-utr"),
-        ("nav-link-contact-hmrc", "Contact HMRC", "/business-account/help/corporation-tax/contact-hmrc")
+        ("nav-link-contact-hmrc", "Contact HMRC", "/business-account/help/corporation-tax/contact-hmrc"),
+        ("nav-link-complaints-to-hmrc", "Make a complaint", "/business-account/help/corporation-tax/complaints-to-hmrc/make-a-complaint")
       )
 
       linksToValidate.foreach { case (id, linkText, url) =>

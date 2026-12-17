@@ -215,5 +215,13 @@ class PageTypeResolverServiceSpec extends ControllerSpecBase with MockitoSugar w
       val expectedContent: HtmlFormat.Appendable = views.html.general.contact_hmrc(pageType.name, frontendAppConfig)(messages)
       result.body mustBe expectedContent.body
     }
+
+    "return the correct HTML for ComplaintsToHMRC PageType" in {
+      val service = new PageTypeResolverService(frontendAppConfig)
+      val pageType = PageType.ComplaintsToHMRC
+      val result = service.resolve(pageType)(fakeServiceInfoRequest(), message)
+      val expectedContent: HtmlFormat.Appendable = views.html.general.complaints_to_hmrc(pageType.name, frontendAppConfig)(messages)
+      result.body mustBe expectedContent.body
+    }
   }
 }

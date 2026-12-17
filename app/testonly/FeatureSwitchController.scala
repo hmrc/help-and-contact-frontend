@@ -1,5 +1,5 @@
 /*
- * Copyright 2024 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -24,25 +24,27 @@ import play.api.mvc.{Action, AnyContent, MessagesControllerComponents}
 import testonly.html.feature_switch
 import uk.gov.hmrc.play.bootstrap.frontend.controller.FrontendController
 import utils.LoggingUtil
+
 import javax.inject.Inject
 import scala.collection.immutable.ListMap
 
-class FeatureSwitchController @Inject()(val cc: MessagesControllerComponents,
-                                        view: feature_switch,
-                                       )(implicit appConfig: FrontendAppConfig) extends FrontendController(cc) with I18nSupport with FeatureToggleSupport with LoggingUtil {
+class FeatureSwitchController @Inject()(val cc: MessagesControllerComponents, view: feature_switch)(
+    implicit appConfig: FrontendAppConfig
+) extends FrontendController(cc)
+    with I18nSupport
+    with FeatureToggleSupport
+    with LoggingUtil {
 
   def onPageLoad(): Action[AnyContent] = Action { implicit request =>
-
     val switches: Map[FeatureSwitch, Boolean] = ListMap(featureSwitches.map(switch => switch -> isEnabled(switch)): _*)
 
     val onSubmit = testonly.routes.FeatureSwitchController.onSubmit()
-    val reset = testonly.routes.FeatureSwitchController.reset()
+    val reset    = testonly.routes.FeatureSwitchController.reset()
 
     Ok(view(switches, onSubmit, reset))
   }
 
   def onSubmit(): Action[AnyContent] = Action { implicit request =>
-
     val formSubmission: Map[String, Seq[String]] =
       request.body.asFormUrlEncoded.fold[Map[String, Seq[String]]](Map())(identity)
 
