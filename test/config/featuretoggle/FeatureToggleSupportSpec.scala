@@ -41,6 +41,12 @@ class FeatureToggleSupportSpec extends SpecBase with FeatureToggleSupport with B
         sys.props.get(ComplaintsToHMRCSectionHeading.name) mustBe Some(false.toString)
       }
 
+      "get value from sys.props when a value is set" in {
+
+        setValue(ComplaintsToHMRCSectionHeading, false.toString)
+        getValue(ComplaintsToHMRCSectionHeading)(frontendAppConfig) mustBe false.toString
+      }
+
       "be able to reset a value" in {
 
         val valueFromApplicationConf: Boolean =
@@ -71,6 +77,20 @@ class FeatureToggleSupportSpec extends SpecBase with FeatureToggleSupport with B
 
           sys.props -= ComplaintsToHMRCSectionHeading.name
           isEnabled(ComplaintsToHMRCSectionHeading)(frontendAppConfig) mustBe true
+        }
+        "isDisabled" must {
+
+          "return true when a feature switch is disabled" in {
+            disable(ComplaintsToHMRCSectionHeading)
+
+            isDisabled(ComplaintsToHMRCSectionHeading)(frontendAppConfig) mustBe true
+          }
+
+          "return false when a feature switch is enabled" in {
+            enable(ComplaintsToHMRCSectionHeading)
+
+            isDisabled(ComplaintsToHMRCSectionHeading)(frontendAppConfig) mustBe false
+          }
         }
       }
     }
