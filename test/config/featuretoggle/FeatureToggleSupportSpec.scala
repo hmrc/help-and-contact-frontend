@@ -78,6 +78,37 @@ class FeatureToggleSupportSpec extends SpecBase with FeatureToggleSupport with B
           sys.props -= ComplaintsToHMRCSectionHeading.name
           isEnabled(ComplaintsToHMRCSectionHeading)(frontendAppConfig) mustBe true
         }
+
+        // Test getValue using FeatureSwitch
+        "be able to get the value of a feature switch" in {
+          enable(ComplaintsToHMRCSectionHeading)
+
+          getValue(ComplaintsToHMRCSectionHeading)(frontendAppConfig) mustBe "true"
+        }
+
+        // Test getValue(String), setValue(String, String) and resetValue(String)
+        "be able to set, get and reset a feature switch using its key" in {
+          val key = ComplaintsToHMRCSectionHeading.name
+
+          setValue(key, "false")
+          getValue(key)(frontendAppConfig) mustBe "false"
+
+          resetValue(key)
+          sys.props.get(key) mustBe None
+        }
+
+        // Test resetAll
+        "be able to reset all feature switches" in {
+          enable(ComplaintsToHMRCSectionHeading)
+
+          resetAll()
+
+          FeatureSwitch.featureSwitches.foreach { featureSwitch =>
+            sys.props.get(featureSwitch.name) mustBe None
+          }
+        }
+
+        //Test Disabled
         "isDisabled" must {
 
           "return true when a feature switch is disabled" in {
