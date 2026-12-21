@@ -10,4 +10,9 @@
 # Failing to follow this rule may result in test routes deployed in production.
 
 # Add all the application routes to the prod.routes file
+GET        /business-account/help/test-only/feature-switch                                       testonly.FeatureSwitchController.onPageLoad()
+POST       /business-account/help/test-only/feature-switch/submit                                testonly.FeatureSwitchController.onSubmit()
+GET        /business-account/help/test-only/feature-switch/reset                                 testonly.FeatureSwitchController.reset()
+POST        /business-account/help/test-only/feature-switch/reset                                 testonly.FeatureSwitchController.reset()
+
 ->         /                          prod.Routes

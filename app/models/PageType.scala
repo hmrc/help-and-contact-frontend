@@ -1,5 +1,5 @@
 /*
- * Copyright 2024 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -119,8 +119,8 @@ object PageType {
 
   case object ComplaintsToHMRC extends PageType {
     val name = "complaints-to-hmrc"
-    val messageKey = ""
-    val category = HelpCategory.GEN
+    val messageKey = "help_and_contact.complaints_to_hmrc.nav"
+    val category = HelpCategory.Complaints
     val route = "corporation-tax/complaints-to-hmrc/make-a-complaint"
   }
 
